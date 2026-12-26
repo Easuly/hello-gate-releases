@@ -27,6 +27,7 @@ Protect important information with other measures as well, such as a Windows acc
 - If Hello Gate is force-stopped while a program is paused for confirmation, that program is closed too.
 - Games are closed and then confirmed instead of paused, to avoid clashing with anti-cheat software. Even so, the possibility that a game objects cannot be ruled out completely.
 - Alert emails may be delayed or may not arrive. Do not rely on them as your only warning.
+- Locked files and folders are blocked with Windows permissions and hidden, not encrypted. An administrator, or anyone who reads the drive from another PC, can still open them. If you remove the app while items are locked, turn the lock off first, or restore access yourself with `icacls "path" /remove:d *S-1-1-0`.
 
 ## 5. Warranty and liability
 The app is provided as is. The operator does not promise that it will always work without problems or stop every intrusion.

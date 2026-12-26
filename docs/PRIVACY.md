@@ -11,7 +11,7 @@ Hello Gate keeps your information on your PC. Nothing about you leaves the PC un
 ## 1. What is stored, and where
 | Information | Where | Why |
 |---|---|---|
-| The list of locked programs (name, publisher, file location) | `%ProgramData%\HelloGate\config.txt` | To know which programs to lock |
+| The list of locked programs (name, publisher, file location) and of locked files and folders (their paths) | `%ProgramData%\HelloGate\config.txt` | To know which programs to lock |
 | Settings (how you confirm, away time, language and so on) | Same file | To work the way you chose |
 | A one-way scrambled form of your app passcode | Same file | To check the passcode. The passcode itself is not stored |
 | The number of wrong passcode tries and when you can try again | Same file | To stop someone from guessing the passcode |
@@ -30,7 +30,7 @@ Hello Gate keeps your information on your PC. Nothing about you leaves the PC un
 **Alert emails (optional, off by default).** If you enter an email address in Settings, the app sends the following to the Hello Gate alert server:
 - your email address,
 - the name of your PC,
-- which event happened (wrong passcode several times, stopped unexpectedly, or turned off),
+- which event happened (wrong passcode several times, force-stopped, or turned off),
 - your language setting.
 
 The alert server runs on Vercel and sends the email through Resend. The server keeps no database of addresses. Vercel and Resend keep their own technical logs, such as the request time, IP address, and a record of the emails sent, under their own policies. The list of locked programs and your passcode are never sent.

@@ -23,9 +23,14 @@ Drop Chrome, Discord, a game or any other app onto the window to lock it. It the
 [한국어 설명은 아래에 있어요.](#hello-gate-한국어)
 
 ## Download
-Get `hello-gate.zip` from the [latest release](https://github.com/Easuly/hello-gate-releases/releases/latest), unzip it and run `hello-gate.exe`. There is no installer.
+1. Open the [latest release](https://github.com/Easuly/hello-gate-releases/releases/latest).
+2. Download `hello-gate.zip` and unzip it.
+3. Run `hello-gate.exe`. There is no installer.
 
-The first time you run it, Windows may show a blue "Windows protected your PC" box, because the app has no paid code signature yet. Click "More info", then "Run anyway".
+If Windows shows a blue "Windows protected your PC" box the first time:
+
+1. Click **More info**.
+2. Click **Run anyway**.
 
 ## How to use
 1. On first run, choose how to confirm it's you: Windows Hello, or a passcode just for this app.
@@ -39,6 +44,17 @@ The app is in English by default. You can switch to Korean, or follow the Window
 ## Updates
 Hello Gate checks this repository for a new version. From version 0.4.1 it downloads and installs the new version by itself, after checking two things: that the update notice carries the developer's signature (Easuly), and that the file matches the fingerprint (SHA-256) in that notice. You can turn this off in Settings and update by hand instead.
 
+## Files and folders
+On the Files & Folders tab, add a file or folder to lock it. Hello Gate blocks it from being opened or deleted and hides it. Nothing inside is changed. Click the item in the list and confirm it's you to open it; click again to lock it.
+
+This is access blocking, not encryption. Turn the lock off (the power button) before removing the app, so locked items are released.
+
+## Apps from the Store
+Apps installed from the Microsoft Store can't be dropped onto the window. Open the app, then choose "Pick from running apps" at the bottom of the Apps tab.
+
+## Recovery keys
+When you create an app passcode, Hello Gate shows three recovery keys once. If you forget the passcode, any one of them lets you set a new one. Each key works once.
+
 ## Alert emails (optional)
 In Settings you can add an email address. Hello Gate then emails you when the passcode is entered wrong several times, when the app stops unexpectedly, or when protection is turned off. You confirm the address with a 6-character code sent by email.
 
@@ -46,7 +62,7 @@ With an alert email set, you can also reset a forgotten app passcode: choose "Fo
 
 ## Good to know
 - Hello Gate keeps casual snooping out. It cannot stop someone with administrator rights on the PC who is determined to turn it off.
-- It only stops programs from opening. It does not encrypt files.
+- It does not encrypt files. Locked files and folders are blocked and hidden, not scrambled.
 - Games are closed and then confirmed, not paused, so that anti-cheat software is not disturbed.
 - Works on 64-bit Windows 10 and 11.
 
@@ -72,9 +88,14 @@ NanumSquareRound by NAVER is included under the SIL Open Font License 1.1. [Deta
 > 지금은 미리보기 단계예요. 아직 고칠 곳이 남아 있으니, 중요한 PC에는 조금 더 다듬어진 뒤에 써 주세요.
 
 ## 받기
-[최신 버전](https://github.com/Easuly/hello-gate-releases/releases/latest)에서 `hello-gate.zip`을 받아 풀고 `hello-gate.exe`를 켜면 돼요. 설치 과정은 없어요.
+1. [최신 버전](https://github.com/Easuly/hello-gate-releases/releases/latest)을 열어요.
+2. `hello-gate.zip`을 받아서 풀어요.
+3. `hello-gate.exe`를 켜요. 설치 과정은 없어요.
 
-처음 켤 때 윈도우가 파란 "PC 보호" 창을 띄울 수 있어요. 아직 유료 서명을 받지 않아서예요. "추가 정보"를 누른 뒤 "실행"을 누르면 켜져요.
+처음 켤 때 윈도우가 파란 "PC 보호" 창을 띄우면:
+
+1. **추가 정보**를 눌러요.
+2. **실행**을 눌러요.
 
 ## 쓰는 법
 1. 처음 켜면 확인 방법을 골라요. 윈도우 헬로 또는 이 앱만의 암호.
@@ -88,6 +109,17 @@ NanumSquareRound by NAVER is included under the SIL Open Font License 1.1. [Deta
 ## 업데이트
 Hello Gate는 이 저장소에서 새 버전이 나왔는지 확인해요. 0.4.1부터는 새 버전을 스스로 받아서 바꿔요. 업데이트 안내문에 개발자(Easuly)의 서명이 붙어 있고, 받은 파일이 그 안내문의 지문(SHA-256)과 같을 때만 써요. 설정에서 끄고 직접 받을 수도 있어요.
 
+## 파일과 폴더
+Files & Folders 탭에서 파일이나 폴더를 더하면 잠겨요. 열거나 지우지 못하게 막고 숨겨요. 안의 내용은 바꾸지 않아요. 목록에서 누르고 본인 확인을 하면 열리고, 다시 누르면 잠겨요.
+
+암호화가 아니라 접근을 막는 방식이에요. 앱을 지우기 전에는 전원 단추로 잠금을 꺼서 잠근 항목을 풀어 주세요.
+
+## 스토어에서 받은 앱
+마이크로소프트 스토어에서 받은 앱은 창에 끌어다 놓을 수 없어요. 그 앱을 켠 다음, Apps 탭 아래의 "Pick from running apps"에서 골라요.
+
+## 복구 키
+앱 암호를 만들면 복구 키 세 개를 한 번 보여 줘요. 암호를 잊었을 때 아무 키나 하나로 새 암호를 정할 수 있어요. 키 하나는 한 번만 쓸 수 있어요.
+
 ## 알림 메일 (선택)
 설정에서 이메일 주소를 등록할 수 있어요. 그러면 암호를 여러 번 틀리거나, 앱이 갑자기 꺼지거나, 잠금을 끄면 메일로 알려 줘요. 주소는 메일로 온 6자리 코드로 확인해요.
 
@@ -95,7 +127,7 @@ Hello Gate는 이 저장소에서 새 버전이 나왔는지 확인해요. 0.4.1
 
 ## 알아둘 것
 - Hello Gate는 일상적인 엿보기를 막는 도구예요. PC의 관리자 권한을 가진 사람이 작정하고 끄는 것까지 막지는 못해요.
-- 프로그램이 켜지는 것을 막을 뿐, 파일을 암호화하지는 않아요.
+- 파일을 암호화하지는 않아요. 잠근 파일과 폴더는 내용을 바꾸지 않고 막고 숨겨요.
 - 게임은 부정행위 방지 프로그램과 부딪치지 않게, 멈추지 않고 끈 다음 확인해요.
 - 윈도우 10과 11, 64비트에서 돌아가요.
 
