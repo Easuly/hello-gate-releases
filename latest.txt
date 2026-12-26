@@ -1,3 +1,4 @@
-0.4.0
-c3c40f4849bf5be96ba552fbd49d0b5577a4cb485215adddb5bec22a2a3f5a73
-https://github.com/Easuly/hello-gate-releases/releases/download/v0.4.0/hello-gate.exe
+0.4.1
+b0c0fd129f2aa1b2d40ff9142dc3ccb613e16dcf98a32d9efe8c82a7850623a8
+https://github.com/Easuly/hello-gate-releases/releases/download/v0.4.1/hello-gate.exe
+695a2e314acefb35fb566ed81531503a6fee9040815ff26bda37efbaf6b45d8da53965e358cbc3aa816a6b99cb871a6b3de8c45f5af28b9ff391db7cd2e379d4

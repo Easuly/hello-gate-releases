@@ -22,7 +22,7 @@ Turn on "Always on" in Settings to start App Lock with Windows and bring it back
 The app is in English by default. You can switch to Korean, or follow the Windows language, in Settings.
 
 ## Updates
-App Lock checks this repository for a new version. From version 0.4.1 it downloads and installs the new version by itself, after checking that the file matches the published fingerprint (SHA-256). You can turn this off in Settings and update by hand instead.
+App Lock checks this repository for a new version. From version 0.4.1 it downloads and installs the new version by itself, after checking two things: that the update notice carries the developer's signature (Easuly), and that the file matches the fingerprint (SHA-256) in that notice. You can turn this off in Settings and update by hand instead.
 
 ## Good to know
 - App Lock keeps casual snooping out. It cannot stop someone with administrator rights on the PC who is determined to turn it off.
@@ -66,7 +66,7 @@ NanumSquareRound by NAVER is included under the SIL Open Font License 1.1. [Deta
 앱은 기본이 영어예요. 설정의 언어에서 한국어로 바꾸거나 윈도우 언어를 따르게 할 수 있어요.
 
 ## 업데이트
-앱 잠금은 이 저장소에서 새 버전이 나왔는지 확인해요. 0.4.1부터는 새 버전을 스스로 받아서 바꿔요. 받은 파일이 공개된 지문(SHA-256)과 같을 때만 써요. 설정에서 끄고 직접 받을 수도 있어요.
+앱 잠금은 이 저장소에서 새 버전이 나왔는지 확인해요. 0.4.1부터는 새 버전을 스스로 받아서 바꿔요. 업데이트 안내문에 개발자(Easuly)의 서명이 붙어 있고, 받은 파일이 그 안내문의 지문(SHA-256)과 같을 때만 써요. 설정에서 끄고 직접 받을 수도 있어요.
 
 ## 알아둘 것
 - 앱 잠금은 일상적인 엿보기를 막는 도구예요. PC의 관리자 권한을 가진 사람이 작정하고 끄는 것까지 막지는 못해요.
