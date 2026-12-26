@@ -3,7 +3,7 @@ name: release
 on:
   push:
     branches: [main]
-    paths: ['latest.txt', 'dist/**']
+    paths: ['latest.txt', 'dist/**', 'NOTES.md', '.github/workflows/release.yml']
 permissions:
   contents: write
 jobs:
@@ -17,7 +17,10 @@ jobs:
           version=$(sed -n 1p latest.txt)
           # 안내문의 지문과 올린 파일이 다르면 릴리스를 만들지 않는다
           echo "$(sed -n 2p latest.txt)  dist/hello-gate.exe" | sha256sum -c -
-          if ! gh release view "v$version" >/dev/null 2>&1; then
+          if gh release view "v$version" >/dev/null 2>&1; then
+            # 이미 있으면 제목과 안내 글만 맞춘다
+            gh release edit "v$version" --title "App Lock $version (preview)" --notes-file NOTES.md
+          else
             gh release create "v$version" dist/hello-gate.exe dist/hello-gate.zip \
-              --title "앱 잠금 $version (미리보기)" --notes-file NOTES.md --prerelease
+              --title "App Lock $version (preview)" --notes-file NOTES.md --prerelease
           fi
