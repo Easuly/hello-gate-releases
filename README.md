@@ -49,6 +49,9 @@ On the Files & Folders tab, add a file or folder to lock it. Hello Gate blocks i
 
 This is access blocking, not encryption. Turn the lock off (the power button) before removing the app, so locked items are released.
 
+## The app itself is locked too
+Opening the Hello Gate window shows only a lock screen until you confirm it's you, so nobody can browse the list of what you've locked. It locks again when you close or minimize the window, or step away.
+
 ## Apps from the Store
 Apps installed from the Microsoft Store can't be dropped onto the window. Open the app, then choose "Pick from running apps" at the bottom of the Apps tab.
 
@@ -113,6 +116,9 @@ Hello Gate는 이 저장소에서 새 버전이 나왔는지 확인해요. 0.4.1
 Files & Folders 탭에서 파일이나 폴더를 더하면 잠겨요. 열거나 지우지 못하게 막고 숨겨요. 안의 내용은 바꾸지 않아요. 목록에서 누르고 본인 확인을 하면 열리고, 다시 누르면 잠겨요.
 
 암호화가 아니라 접근을 막는 방식이에요. 앱을 지우기 전에는 전원 단추로 잠금을 꺼서 잠근 항목을 풀어 주세요.
+
+## 앱 자체도 잠겨요
+Hello Gate 창을 열면 본인 확인을 하기 전까지는 잠금 화면만 보여요. 무엇을 잠갔는지 다른 사람이 훑어볼 수 없어요. 창을 닫거나 내리거나 자리를 비우면 다시 잠겨요.
 
 ## 스토어에서 받은 앱
 마이크로소프트 스토어에서 받은 앱은 창에 끌어다 놓을 수 없어요. 그 앱을 켠 다음, Apps 탭 아래의 "Pick from running apps"에서 골라요.
