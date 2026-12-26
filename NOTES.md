@@ -1,10 +1,19 @@
-앱 잠금의 첫 미리보기예요.
+App Lock 0.4.1 (preview)
 
-- 앱을 끌어다 놓아 잠그고, 윈도우 헬로나 앱 암호로 열어요.
-- 앱 암호는 4자리, 6자리, 숫자, 글자 포함 가운데 골라요.
-- 자리를 비우면 열려 있던 앱을 다시 잠가요. 영상을 보는 중에는 잠그지 않아요.
-- "항상 지키기"를 켜면 윈도우와 함께 시작하고, 꺼도 다시 켜져요.
-- 새 버전이 나오면 앱이 알려 줘요.
-- 한국어와 영어, 밝은 화면과 어두운 화면을 지원해요.
+- The app is now in English by default. Korean, or following the Windows language, can be chosen in Settings. If you already picked a language, it stays.
+- App Lock now updates itself. It checks every few hours, downloads the new version, checks its fingerprint (SHA-256) and swaps itself in. It waits while a locked app is paused for confirmation. You can turn this off in Settings.
+- Updates are signed. The app accepts an update only if the notice carries the developer's signature, so a tampered notice or file is ignored.
+- With "Always on", the background service does the update, so no administrator prompt is needed.
+
+There is still no paid code signature, so Windows shows a blue warning the first time. Click "More info", then "Run anyway".
+
+---
+
+앱 잠금 0.4.1 (미리보기)
+
+- 앱의 기본 언어가 영어가 됐어요. 설정에서 한국어나 윈도우 언어 따르기를 고를 수 있어요. 이미 고른 언어는 그대로예요.
+- 앱이 스스로 업데이트해요. 몇 시간마다 확인하고, 새 버전을 받아 지문(SHA-256)을 확인한 뒤 바꿔요. 확인을 기다리며 멈춰 둔 앱이 있으면 기다려요. 설정에서 끌 수 있어요.
+- 업데이트에 서명이 붙어요. 안내문에 개발자의 서명이 있을 때만 받아들여서, 누가 안내문이나 파일을 바꿔치기해도 무시해요.
+- "항상 지키기"를 켠 상태에서는 뒤에서 지키는 서비스가 업데이트해서, 관리자 승인 창이 뜨지 않아요.
 
 아직 유료 서명이 없어서 처음 켤 때 윈도우의 파란 경고창이 떠요. "추가 정보", "실행"을 누르면 돼요.
