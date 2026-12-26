@@ -24,3 +24,9 @@ jobs:
             gh release create "v$version" dist/hello-gate.exe dist/hello-gate.zip \
               --title "Hello Gate $version (preview)" --notes-file NOTES.md --prerelease
           fi
+          # Keep older releases under the current app name
+          for tag in $(gh release list --limit 50 --json tagName -q '.[].tagName'); do
+            [ "$tag" = "v$version" ] && continue
+            gh release view "$tag" --json body -q .body | sed 's/App Lock/Hello Gate/g; s/앱 잠금/Hello Gate/g' > old-notes.md
+            gh release edit "$tag" --title "Hello Gate ${tag#v} (preview)" --notes-file old-notes.md
+          done

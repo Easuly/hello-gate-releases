@@ -1,6 +1,6 @@
 Hello Gate 0.4.2 (preview)
 
-- The app is now called Hello Gate (it was App Lock).
+- New name: Hello Gate.
 - Alert emails. Add an email address in Settings and Hello Gate emails you when the passcode is wrong several times, when the app stops unexpectedly, or when protection is turned off.
 - Forgot your app passcode? With an alert email set, you can reset it with a code sent by email.
 - A short walkthrough appears the first time you open Settings.
@@ -13,7 +13,7 @@ There is still no paid code signature, so Windows shows a blue warning the first
 
 Hello Gate 0.4.2 (미리보기)
 
-- 앱 이름이 Hello Gate가 됐어요 (예전 이름은 App Lock).
+- 새 이름: Hello Gate.
 - 알림 메일. 설정에서 이메일 주소를 등록하면, 암호를 여러 번 틀리거나 앱이 갑자기 꺼지거나 잠금을 끄면 메일로 알려 줘요.
 - 앱 암호를 잊었을 때, 알림 메일을 등록해 뒀으면 메일로 온 코드로 다시 정할 수 있어요.
 - 설정에 처음 들어가면 짧은 안내가 나와요.
