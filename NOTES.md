@@ -1,19 +1,23 @@
-App Lock 0.4.1 (preview)
+Hello Gate 0.4.2 (preview)
 
-- The app is now in English by default. Korean, or following the Windows language, can be chosen in Settings. If you already picked a language, it stays.
-- App Lock now updates itself. It checks every few hours, downloads the new version, checks its fingerprint (SHA-256) and swaps itself in. It waits while a locked app is paused for confirmation. You can turn this off in Settings.
-- Updates are signed. The app accepts an update only if the notice carries the developer's signature, so a tampered notice or file is ignored.
-- With "Always on", the background service does the update, so no administrator prompt is needed.
+- The app is now called Hello Gate (it was App Lock).
+- Alert emails. Add an email address in Settings and Hello Gate emails you when the passcode is wrong several times, when the app stops unexpectedly, or when protection is turned off.
+- Forgot your app passcode? With an alert email set, you can reset it with a code sent by email.
+- A short walkthrough appears the first time you open Settings.
+- Text is heavier and easier to read.
+- The privacy policy and terms of use are now in English.
 
 There is still no paid code signature, so Windows shows a blue warning the first time. Click "More info", then "Run anyway".
 
 ---
 
-앱 잠금 0.4.1 (미리보기)
+Hello Gate 0.4.2 (미리보기)
 
-- 앱의 기본 언어가 영어가 됐어요. 설정에서 한국어나 윈도우 언어 따르기를 고를 수 있어요. 이미 고른 언어는 그대로예요.
-- 앱이 스스로 업데이트해요. 몇 시간마다 확인하고, 새 버전을 받아 지문(SHA-256)을 확인한 뒤 바꿔요. 확인을 기다리며 멈춰 둔 앱이 있으면 기다려요. 설정에서 끌 수 있어요.
-- 업데이트에 서명이 붙어요. 안내문에 개발자의 서명이 있을 때만 받아들여서, 누가 안내문이나 파일을 바꿔치기해도 무시해요.
-- "항상 지키기"를 켠 상태에서는 뒤에서 지키는 서비스가 업데이트해서, 관리자 승인 창이 뜨지 않아요.
+- 앱 이름이 Hello Gate가 됐어요 (예전 이름은 App Lock).
+- 알림 메일. 설정에서 이메일 주소를 등록하면, 암호를 여러 번 틀리거나 앱이 갑자기 꺼지거나 잠금을 끄면 메일로 알려 줘요.
+- 앱 암호를 잊었을 때, 알림 메일을 등록해 뒀으면 메일로 온 코드로 다시 정할 수 있어요.
+- 설정에 처음 들어가면 짧은 안내가 나와요.
+- 글자가 더 굵어져서 읽기 편해졌어요.
+- 개인정보처리방침과 이용약관을 영어로 바꿨어요.
 
 아직 유료 서명이 없어서 처음 켤 때 윈도우의 파란 경고창이 떠요. "추가 정보", "실행"을 누르면 돼요.

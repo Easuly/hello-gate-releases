@@ -1,11 +1,11 @@
-# App Lock
+# Hello Gate
 
-App Lock makes Windows ask who you are before a chosen app opens.
+Hello Gate makes Windows ask who you are before a chosen app opens.
 Drop Chrome, Discord, a game or any other app onto the window to lock it. It then opens only after Windows Hello (face, fingerprint or Windows PIN) or an app passcode.
 
 > This is an early preview. There are still rough edges, so wait for a more finished version before relying on it on an important PC.
 
-[한국어 설명은 아래에 있어요.](#앱-잠금-한국어)
+[한국어 설명은 아래에 있어요.](#hello-gate-한국어)
 
 ## Download
 Get `hello-gate.zip` from [Releases](https://github.com/Easuly/hello-gate-releases/releases), unzip it and run `hello-gate.exe`. There is no installer.
@@ -17,25 +17,30 @@ The first time you run it, Windows may show a blue "Windows protected your PC" b
 2. Drop an app or a shortcut onto the window.
 3. When that app starts, a confirmation appears first. The app opens only after you pass it.
 
-Turn on "Always on" in Settings to start App Lock with Windows and bring it back if someone closes it. Turning it on or off needs administrator approval once.
+Turn on "Always on" in Settings to start Hello Gate with Windows and bring it back if someone closes it. Turning it on or off needs administrator approval once.
 
 The app is in English by default. You can switch to Korean, or follow the Windows language, in Settings.
 
 ## Updates
-App Lock checks this repository for a new version. From version 0.4.1 it downloads and installs the new version by itself, after checking two things: that the update notice carries the developer's signature (Easuly), and that the file matches the fingerprint (SHA-256) in that notice. You can turn this off in Settings and update by hand instead.
+Hello Gate checks this repository for a new version. From version 0.4.1 it downloads and installs the new version by itself, after checking two things: that the update notice carries the developer's signature (Easuly), and that the file matches the fingerprint (SHA-256) in that notice. You can turn this off in Settings and update by hand instead.
+
+## Alert emails (optional)
+In Settings you can add an email address. Hello Gate then emails you when the passcode is entered wrong several times, when the app stops unexpectedly, or when protection is turned off. You confirm the address with a 6-character code sent by email.
+
+With an alert email set, you can also reset a forgotten app passcode: choose "Forgot passcode?" on the passcode screen and enter the code that is emailed to you.
 
 ## Good to know
-- App Lock keeps casual snooping out. It cannot stop someone with administrator rights on the PC who is determined to turn it off.
+- Hello Gate keeps casual snooping out. It cannot stop someone with administrator rights on the PC who is determined to turn it off.
 - It only stops programs from opening. It does not encrypt files.
 - Games are closed and then confirmed, not paused, so that anti-cheat software is not disturbed.
 - Works on 64-bit Windows 10 and 11.
 
 ## Privacy
-App Lock stores the list of locked apps and its settings only on this PC. Windows handles your face and fingerprint; the app receives only the result.
-It connects to the internet only to check for and download a new version, and sends nothing about this PC when it does.
+Hello Gate stores the list of locked apps and its settings only on this PC. Windows handles your face and fingerprint; the app receives only the result.
+It connects to the internet to check for and download a new version, and sends nothing about this PC when it does. If you turn on alert emails, your email address, the PC's name and the kind of event are sent to the alert server so the email can be delivered.
 
-- [Privacy Policy (draft, Korean)](docs/PRIVACY.md)
-- [Terms of Use (draft, Korean)](docs/TERMS.md)
+- [Privacy Policy (draft)](docs/PRIVACY.md)
+- [Terms of Use (draft)](docs/TERMS.md)
 
 Questions and reports: [GitHub Issues](https://github.com/Easuly/hello-gate-releases/issues). Issues are public, so please do not post personal information or your passcode.
 
@@ -44,7 +49,7 @@ NanumSquareRound by NAVER is included under the SIL Open Font License 1.1. [Deta
 
 ---
 
-# 앱 잠금 (한국어)
+# Hello Gate (한국어)
 
 윈도우에서 고른 앱을 켤 때마다 본인 확인을 거치게 하는 앱이에요.
 크롬, 디스코드, 게임처럼 남이 열면 곤란한 앱을 창에 끌어다 놓으면 잠기고, 윈도우 헬로(얼굴, 지문, 윈도우 PIN)나 앱 암호로만 열려요.
@@ -66,20 +71,25 @@ NanumSquareRound by NAVER is included under the SIL Open Font License 1.1. [Deta
 앱은 기본이 영어예요. 설정의 언어에서 한국어로 바꾸거나 윈도우 언어를 따르게 할 수 있어요.
 
 ## 업데이트
-앱 잠금은 이 저장소에서 새 버전이 나왔는지 확인해요. 0.4.1부터는 새 버전을 스스로 받아서 바꿔요. 업데이트 안내문에 개발자(Easuly)의 서명이 붙어 있고, 받은 파일이 그 안내문의 지문(SHA-256)과 같을 때만 써요. 설정에서 끄고 직접 받을 수도 있어요.
+Hello Gate는 이 저장소에서 새 버전이 나왔는지 확인해요. 0.4.1부터는 새 버전을 스스로 받아서 바꿔요. 업데이트 안내문에 개발자(Easuly)의 서명이 붙어 있고, 받은 파일이 그 안내문의 지문(SHA-256)과 같을 때만 써요. 설정에서 끄고 직접 받을 수도 있어요.
+
+## 알림 메일 (선택)
+설정에서 이메일 주소를 등록할 수 있어요. 그러면 암호를 여러 번 틀리거나, 앱이 갑자기 꺼지거나, 잠금을 끄면 메일로 알려 줘요. 주소는 메일로 온 6자리 코드로 확인해요.
+
+알림 메일을 등록해 두면 앱 암호를 잊었을 때도 다시 정할 수 있어요. 암호 입력 화면에서 "암호를 잊었어요"를 누르고 메일로 온 코드를 넣으면 돼요.
 
 ## 알아둘 것
-- 앱 잠금은 일상적인 엿보기를 막는 도구예요. PC의 관리자 권한을 가진 사람이 작정하고 끄는 것까지 막지는 못해요.
+- Hello Gate는 일상적인 엿보기를 막는 도구예요. PC의 관리자 권한을 가진 사람이 작정하고 끄는 것까지 막지는 못해요.
 - 프로그램이 켜지는 것을 막을 뿐, 파일을 암호화하지는 않아요.
 - 게임은 부정행위 방지 프로그램과 부딪치지 않게, 멈추지 않고 끈 다음 확인해요.
 - 윈도우 10과 11, 64비트에서 돌아가요.
 
 ## 개인정보
-앱 잠금은 잠근 앱 목록과 설정을 이 PC 안에만 저장해요. 얼굴과 지문은 윈도우가 처리하고 앱은 결과만 받아요.
-인터넷에는 새 버전을 확인하고 받을 때만 접속하고, 그때도 이 PC의 정보는 보내지 않아요.
+Hello Gate는 잠근 앱 목록과 설정을 이 PC 안에만 저장해요. 얼굴과 지문은 윈도우가 처리하고 앱은 결과만 받아요.
+인터넷에는 새 버전을 확인하고 받을 때 접속하고, 그때 이 PC의 정보는 보내지 않아요. 알림 메일을 켜면 메일을 보내기 위해 이메일 주소, PC 이름, 무슨 일인지가 알림 서버로 가요.
 
-- [개인정보처리방침 (초안)](docs/PRIVACY.md)
-- [이용약관 (초안)](docs/TERMS.md)
+- [개인정보처리방침 (초안, 영어)](docs/PRIVACY.md)
+- [이용약관 (초안, 영어)](docs/TERMS.md)
 
 문의는 [GitHub Issues](https://github.com/Easuly/hello-gate-releases/issues)에 남겨 주세요. 누구나 볼 수 있는 곳이니 개인정보나 앱 암호는 적지 마세요.
 

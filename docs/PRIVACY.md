@@ -1,45 +1,52 @@
-# 개인정보처리방침 (초안)
+# Privacy Policy (draft)
 
-시행일: 정식 배포일에 맞춰 적는다
-대상: 앱 잠금 (hello-gate) 윈도우 앱
+Effective date: December 27, 2026
+Applies to: Hello Gate, a Windows app
 
-> 미리보기 단계의 초안이다. 전문가의 법률 검토는 아직 받지 않았다.
+> This is a draft for the preview stage. It has not been reviewed by a lawyer.
 
-## 한 줄 요약
-앱 잠금은 사용자의 정보를 인터넷으로 보내지 않는다. 모든 정보는 사용자의 PC 안에만 저장된다.
+## In short
+Hello Gate keeps your information on your PC. Nothing about you leaves the PC unless you turn on alert emails, and then only what is listed in section 3.
 
-## 1. 저장하는 정보와 위치
-| 정보 | 저장 위치 | 쓰는 곳 |
+## 1. What is stored, and where
+| Information | Where | Why |
 |---|---|---|
-| 잠근 프로그램 목록 (이름, 만든 회사, 파일 위치) | `%ProgramData%\HelloGate\config.txt` | 어떤 프로그램을 잠글지 알기 위해 |
-| 설정 (확인 방법, 자리 비움 시간, 언어 등) | 같은 파일 | 고른 대로 동작하기 위해 |
-| 앱 암호를 되돌릴 수 없게 바꾼 값 | 같은 파일 | 암호가 맞는지 확인하기 위해. 암호 자체는 저장하지 않는다 |
-| 암호를 틀린 횟수와 다시 입력할 수 있는 시각 | 같은 파일 | 암호를 마구 눌러보는 것을 막기 위해 |
-| 동작 기록 (언제 무엇을 잠그고 열었는지) | `%LOCALAPPDATA%\HelloGate\log.txt`, `%ProgramData%\HelloGate\service.log` | 문제가 생겼을 때 원인을 찾기 위해 |
+| The list of locked programs (name, publisher, file location) | `%ProgramData%\HelloGate\config.txt` | To know which programs to lock |
+| Settings (how you confirm, away time, language and so on) | Same file | To work the way you chose |
+| A one-way scrambled form of your app passcode | Same file | To check the passcode. The passcode itself is not stored |
+| The number of wrong passcode tries and when you can try again | Same file | To stop someone from guessing the passcode |
+| Your alert email address and a proof that it was verified, if you turn alerts on | Same file | To send alert emails |
+| An activity log (when something was locked or opened) | `%LOCALAPPDATA%\HelloGate\log.txt`, `%ProgramData%\HelloGate\service.log` | To find the cause when something goes wrong |
 
-## 2. 저장하지 않는 정보
-- 얼굴, 지문 같은 생체 정보. 윈도우 헬로는 윈도우가 직접 처리하고, 앱은 "통과했다, 안 했다"는 결과만 받는다.
-- 윈도우 계정의 암호와 PIN.
-- 잠근 프로그램 안의 내용, 화면, 입력한 글자.
-- 사용 통계, 광고 식별자.
+## 2. What is not stored
+- Biometric information such as your face or fingerprint. Windows Hello is handled by Windows; the app only learns whether you passed.
+- Your Windows account password or PIN.
+- Anything inside a locked program: its contents, its screen, or what you type.
+- Usage statistics or advertising identifiers.
 
-## 3. 다른 곳에 보내거나 맡기는 일
-없다. 앱은 새 버전이 나왔는지 확인하고 새 버전을 받을 때만 인터넷에 접속한다(GitHub의 안내 파일과 앱 파일을 받는다). 그때도 이 PC의 정보는 보내지 않는다. 스스로 받는 기능은 설정에서 끌 수 있다.
+## 3. What is sent over the internet
+**Updates.** The app checks GitHub for a new version and downloads it (a small notice file and the app file). Nothing about your PC is sent when it does. You can turn automatic updates off in Settings.
 
-## 4. 보관 기간과 지우는 방법
-정보는 사용자가 지울 때까지 PC에 남는다. 위 표의 폴더를 지우면 모두 사라진다.
-"항상 지키기"를 끄면 서비스는 지워지지만, 다시 쓸 때를 위해 잠근 목록과 설정은 남겨 둔다.
+**Alert emails (optional, off by default).** If you enter an email address in Settings, the app sends the following to the Hello Gate alert server:
+- your email address,
+- the name of your PC,
+- which event happened (wrong passcode several times, stopped unexpectedly, or turned off),
+- your language setting.
 
-## 5. 앞으로 바뀔 수 있는 것
-아래 기능은 계획 단계다. 넣기 전에 이 문서를 먼저 고치고, 앱 안에서 동의를 받는다.
-- 침입 알림 메일: 사용자가 등록한 이메일 주소로 알림을 보낸다. 이때 이메일 주소와 알림 내용이 메일 발송 서버를 거친다.
+The alert server runs on Vercel and sends the email through Resend. The server keeps no database of addresses. Vercel and Resend keep their own technical logs, such as the request time, IP address, and a record of the emails sent, under their own policies. The list of locked programs and your passcode are never sent.
 
-## 6. 사용자의 권리
-자기 정보를 보고, 고치고, 지울 수 있다. 정보가 모두 PC 안에 있으므로 직접 할 수 있고, 도움이 필요하면 아래로 연락한다.
+By entering your address and the verification code, you agree to this. Turning alerts off in Settings removes the address from your PC and stops all sending.
 
-## 7. 운영자와 문의
-- 운영자: Easuly
-- 문의: [GitHub Issues](https://github.com/Easuly/hello-gate-releases/issues)에 남긴다. 누구나 볼 수 있는 곳이니 개인정보나 앱 암호는 적지 않는다.
+## 4. How long it is kept, and how to delete it
+Information stays on your PC until you delete it. Deleting the folders in the table above removes all of it.
+Turning off "Always on" removes the background service, but keeps the locked list and settings so you can use them again.
 
-## 8. 바뀐 내용 알리기
-이 문서가 바뀌면 배포 페이지와 앱 안에서 알린다.
+## 5. Your rights
+You can see, change and delete your information. Because it is on your own PC you can do this yourself. If you need help, contact us below.
+
+## 6. Operator and contact
+- Operator: Easuly
+- Contact: [GitHub Issues](https://github.com/Easuly/hello-gate-releases/issues). Issues are public, so do not post personal information or your passcode.
+
+## 7. Changes
+If this policy changes, the change is announced on the download page and in the app.

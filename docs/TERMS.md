@@ -1,46 +1,47 @@
-# 이용약관 (초안)
+# Terms of Use (draft)
 
-시행일: 정식 배포일에 맞춰 적는다
-대상: 앱 잠금 (hello-gate) 윈도우 앱
+Effective date: December 27, 2026
+Applies to: Hello Gate, a Windows app
 
-> 미리보기 단계의 초안이다. 전문가의 법률 검토는 아직 받지 않았다.
+> This is a draft for the preview stage. It has not been reviewed by a lawyer.
 
-## 1. 이 앱이 하는 일
-사용자가 고른 프로그램이 켜질 때 본인 확인(윈도우 헬로 또는 앱 암호)을 거치게 한다.
+## 1. What the app does
+When a program you chose starts, Hello Gate asks you to confirm it's you (Windows Hello or an app passcode) before the program opens.
 
-## 2. 쓸 수 있는 범위
-- 개인과 회사 모두 무료로 쓸 수 있다.
-- 자기 PC이거나, 주인에게 허락받은 PC에서만 쓴다. 남의 PC를 허락 없이 잠그는 데 쓰면 안 된다.
-- 앱을 뜯어 고쳐서 다시 배포하거나, 이 앱인 것처럼 속여 배포하면 안 된다.
+## 2. Permitted use
+- Free for individuals and companies.
+- Use it only on your own PC, or on a PC whose owner has given you permission. Do not use it to lock someone else's PC without permission.
+- Do not modify and redistribute the app, and do not distribute something else pretending to be this app.
 
-## 3. 꼭 알아야 할 한계
-앱 잠금은 일상적인 엿보기를 막는 도구다. 아래는 막지 못한다.
-- PC의 관리자 권한을 가진 사람이 작정하고 끄는 것.
-- 저장 장치를 떼어 다른 PC에서 읽는 것. 앱 잠금은 프로그램이 켜지는 것을 막을 뿐, 파일을 암호화하지 않는다.
-- 윈도우 계정 자체가 뚫린 경우.
+## 3. Limits you must know
+Hello Gate keeps casual snooping out. It does not stop:
+- someone with administrator rights on the PC who is determined to turn it off,
+- someone who removes the storage drive and reads it on another PC. Hello Gate only stops programs from opening; it does not encrypt files,
+- a Windows account that has itself been broken into.
 
-중요한 정보는 윈도우 계정 암호, 디스크 암호화 같은 다른 보호 수단과 함께 지킨다.
+Protect important information with other measures as well, such as a Windows account password and disk encryption.
 
-## 4. 사용자가 조심할 것
-- 앱 암호를 잊으면 잠금을 풀기 어렵다. 암호는 사용자가 책임지고 기억한다.
-- 자리 비움 잠금이 켜져 있으면 열려 있던 프로그램이 멈춘다. 본인 확인에 실패한 채로 PC를 끄면 저장하지 않은 작업을 잃을 수 있다.
-- 본인 확인을 하는 도중에 앱 잠금이 강제로 꺼지면, 멈춰 있던 프로그램도 함께 꺼진다.
-- 게임은 부정행위 방지 프로그램과 부딪칠 수 있어서 멈추지 않고 끈 다음 확인한다. 그래도 게임 쪽에서 문제 삼을 가능성을 완전히 없앨 수는 없다.
+## 4. What you should be careful about
+- If you forget the app passcode, unlocking is difficult. You are responsible for remembering it.
+- When away-locking is on, open programs are paused. If you turn off the PC without passing confirmation, you may lose unsaved work.
+- If Hello Gate is force-stopped while a program is paused for confirmation, that program is closed too.
+- Games are closed and then confirmed instead of paused, to avoid clashing with anti-cheat software. Even so, the possibility that a game objects cannot be ruled out completely.
+- Alert emails may be delayed or may not arrive. Do not rely on them as your only warning.
 
-## 5. 보증과 책임
-앱은 있는 그대로 제공한다. 운영자는 앱이 항상 문제없이 돌아간다거나 모든 침입을 막는다고 보증하지 않는다.
-앱을 쓰다가 생긴 데이터 손실, 작업 중단 같은 손해에 대해, 법이 허용하는 범위에서 운영자는 책임지지 않는다.
-다만 운영자의 고의나 큰 잘못으로 생긴 손해는 예외다.
+## 5. Warranty and liability
+The app is provided as is. The operator does not promise that it will always work without problems or stop every intrusion.
+To the extent the law allows, the operator is not liable for losses such as lost data or interrupted work that arise from using the app.
+This does not apply to losses caused by the operator's intent or gross negligence.
 
-## 6. 함께 들어 있는 것
-앱에는 네이버의 나눔스퀘어라운드 글꼴이 SIL Open Font License 1.1에 따라 들어 있다. 글꼴의 권리는 네이버에 있다.
+## 6. Included material
+The app includes the NanumSquareRound font by NAVER under the SIL Open Font License 1.1. The rights to the font belong to NAVER.
 
-## 7. 약관이 바뀔 때
-약관이 바뀌면 배포 페이지와 앱 안에서 알린다. 바뀐 뒤에도 계속 쓰면 동의한 것으로 본다.
+## 7. Changes to these terms
+If these terms change, the change is announced on the download page and in the app. Continuing to use the app after a change means you accept it.
 
-## 8. 따르는 법
-이 약관은 대한민국 법을 따른다.
+## 8. Governing law
+These terms are governed by the laws of the Republic of Korea.
 
-## 9. 운영자와 문의
-- 운영자: Easuly
-- 문의: [GitHub Issues](https://github.com/Easuly/hello-gate-releases/issues)에 남긴다. 누구나 볼 수 있는 곳이니 개인정보나 앱 암호는 적지 않는다.
+## 9. Operator and contact
+- Operator: Easuly
+- Contact: [GitHub Issues](https://github.com/Easuly/hello-gate-releases/issues). Issues are public, so do not post personal information or your passcode.

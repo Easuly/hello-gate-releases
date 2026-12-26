@@ -1,4 +1,4 @@
-# dist 폴더의 파일로 릴리스를 만든다. latest.txt의 첫 줄이 버전, 둘째 줄이 exe의 지문이다.
+# Builds a release from dist/. latest.txt holds the version on line 1 and the exe's SHA-256 on line 2.
 name: release
 on:
   push:
@@ -15,12 +15,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           version=$(sed -n 1p latest.txt)
-          # 안내문의 지문과 올린 파일이 다르면 릴리스를 만들지 않는다
+          # Stop if the file doesn't match the fingerprint in latest.txt
           echo "$(sed -n 2p latest.txt)  dist/hello-gate.exe" | sha256sum -c -
           if gh release view "v$version" >/dev/null 2>&1; then
-            # 이미 있으면 제목과 안내 글만 맞춘다
-            gh release edit "v$version" --title "App Lock $version (preview)" --notes-file NOTES.md
+            # Already released: just refresh the title and notes
+            gh release edit "v$version" --title "Hello Gate $version (preview)" --notes-file NOTES.md
           else
             gh release create "v$version" dist/hello-gate.exe dist/hello-gate.zip \
-              --title "App Lock $version (preview)" --notes-file NOTES.md --prerelease
+              --title "Hello Gate $version (preview)" --notes-file NOTES.md --prerelease
           fi
