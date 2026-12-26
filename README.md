@@ -6,7 +6,7 @@
 > 지금은 미리보기 단계예요. 아직 고칠 곳이 남아 있으니, 중요한 PC에는 조금 더 다듬어진 뒤에 써 주세요.
 
 ## 받기
-[최신 버전 받기](https://github.com/Easuly/hello-gate-releases/releases/latest)에서 `hello-gate.zip`을 받아 풀고 `hello-gate.exe`를 켜면 돼요. 설치 과정은 없어요.
+[받는 곳](https://github.com/Easuly/hello-gate-releases/releases)에서 `hello-gate.zip`을 받아 풀고 `hello-gate.exe`를 켜면 돼요. 설치 과정은 없어요.
 
 처음 켤 때 윈도우가 파란 "PC 보호" 창을 띄울 수 있어요. 아직 유료 서명을 받지 않아서예요. "추가 정보"를 누른 뒤 "실행"을 누르면 켜져요.
 
