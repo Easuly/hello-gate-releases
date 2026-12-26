@@ -19,10 +19,10 @@ jobs:
           echo "$(sed -n 2p latest.txt)  dist/hello-gate.exe" | sha256sum -c -
           if gh release view "v$version" >/dev/null 2>&1; then
             # Already released: just refresh the title and notes
-            gh release edit "v$version" --title "Hello Gate $version (preview)" --notes-file NOTES.md
+            gh release edit "v$version" --title "Hello Gate $version (preview)" --notes-file NOTES.md --prerelease=false --latest
           else
             gh release create "v$version" dist/hello-gate.exe dist/hello-gate.zip \
-              --title "Hello Gate $version (preview)" --notes-file NOTES.md --prerelease
+              --title "Hello Gate $version (preview)" --notes-file NOTES.md --latest
           fi
           # Keep older releases under the current app name
           for tag in $(gh release list --limit 50 --json tagName -q '.[].tagName'); do

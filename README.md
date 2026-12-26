@@ -1,4 +1,19 @@
-# Hello Gate
+<p align="center">
+  <img src="logo.png" width="120" alt="Hello Gate">
+</p>
+
+<h1 align="center">Hello Gate</h1>
+
+<p align="center">
+  Confirm it's you before chosen Windows apps open.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Easuly/hello-gate-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Easuly/hello-gate-releases?label=download&color=0071e3&style=flat-square" alt="Download"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-2b2f3a?style=flat-square" alt="Windows 10 / 11">
+</p>
+
+---
 
 Hello Gate makes Windows ask who you are before a chosen app opens.
 Drop Chrome, Discord, a game or any other app onto the window to lock it. It then opens only after Windows Hello (face, fingerprint or Windows PIN) or an app passcode.
@@ -8,7 +23,7 @@ Drop Chrome, Discord, a game or any other app onto the window to lock it. It the
 [한국어 설명은 아래에 있어요.](#hello-gate-한국어)
 
 ## Download
-Get `hello-gate.zip` from [Releases](https://github.com/Easuly/hello-gate-releases/releases), unzip it and run `hello-gate.exe`. There is no installer.
+Get `hello-gate.zip` from the [latest release](https://github.com/Easuly/hello-gate-releases/releases/latest), unzip it and run `hello-gate.exe`. There is no installer.
 
 The first time you run it, Windows may show a blue "Windows protected your PC" box, because the app has no paid code signature yet. Click "More info", then "Run anyway".
 
@@ -57,7 +72,7 @@ NanumSquareRound by NAVER is included under the SIL Open Font License 1.1. [Deta
 > 지금은 미리보기 단계예요. 아직 고칠 곳이 남아 있으니, 중요한 PC에는 조금 더 다듬어진 뒤에 써 주세요.
 
 ## 받기
-[받는 곳](https://github.com/Easuly/hello-gate-releases/releases)에서 `hello-gate.zip`을 받아 풀고 `hello-gate.exe`를 켜면 돼요. 설치 과정은 없어요.
+[최신 버전](https://github.com/Easuly/hello-gate-releases/releases/latest)에서 `hello-gate.zip`을 받아 풀고 `hello-gate.exe`를 켜면 돼요. 설치 과정은 없어요.
 
 처음 켤 때 윈도우가 파란 "PC 보호" 창을 띄울 수 있어요. 아직 유료 서명을 받지 않아서예요. "추가 정보"를 누른 뒤 "실행"을 누르면 켜져요.
 
