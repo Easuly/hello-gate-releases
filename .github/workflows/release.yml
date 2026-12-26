@@ -1,0 +1,23 @@
+# dist 폴더의 파일로 릴리스를 만든다. latest.txt의 첫 줄이 버전, 둘째 줄이 exe의 지문이다.
+name: release
+on:
+  push:
+    branches: [main]
+    paths: ['latest.txt', 'dist/**']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(sed -n 1p latest.txt)
+          # 안내문의 지문과 올린 파일이 다르면 릴리스를 만들지 않는다
+          echo "$(sed -n 2p latest.txt)  dist/hello-gate.exe" | sha256sum -c -
+          if ! gh release view "v$version" >/dev/null 2>&1; then
+            gh release create "v$version" dist/hello-gate.exe dist/hello-gate.zip \
+              --title "앱 잠금 $version (미리보기)" --notes-file NOTES.md --prerelease
+          fi
