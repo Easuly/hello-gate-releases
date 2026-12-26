@@ -28,5 +28,7 @@ jobs:
           for tag in $(gh release list --limit 50 --json tagName -q '.[].tagName'); do
             [ "$tag" = "v$version" ] && continue
             gh release view "$tag" --json body -q .body | sed '/^---$/,$d; s/App Lock/Hello Gate/g' > old-notes.md
+            # Notes written only in Korean get a short English line instead
+            if LC_ALL=C.UTF-8 grep -qP '[\x{AC00}-\x{D7A3}]' old-notes.md; then echo "Earlier preview release." > old-notes.md; fi
             gh release edit "$tag" --title "Hello Gate ${tag#v} (preview)" --notes-file old-notes.md
           done
