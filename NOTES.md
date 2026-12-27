@@ -1,10 +1,9 @@
-Hello Gate 0.6.0
+Hello Gate 0.7.0
 
-- New: choose Simple or Full protection during setup. With Full, Windows refuses to start your locked apps whenever Hello Gate isn't running, so force-closing it leaves no gap. Switch any time in Settings, on the Security tab.
-- If the Hello Gate window is force-closed, locked apps that were open are paused until you confirm it's you again.
-- Translucent background: the Windows caption buttons no longer show through, and text is easier to read.
-- The Back arrow lines up with its label.
-
-With Full protection, always remove Hello Gate from Installed apps. See the README for details.
+- The setup is now only a setup. It installs the app to a fixed place and opens it from there, so nothing is left running from your Downloads folder. No admin rights? Choose "Install just for me, no admin".
+- Hello Gate opens the moment you sign in to Windows.
+- Running a newer setup while Hello Gate is open now offers to replace the installed version. Your settings stay.
+- Fixed: after removing Hello Gate and installing it again, Windows could delete the new copy on the next restart.
+- Full protection also stops a locked app from being copied and started elsewhere while Hello Gate is off, and recovers on its own if a shutdown is cancelled.
 
 If Windows shows a blue box the first time, click "More info", then "Run anyway".

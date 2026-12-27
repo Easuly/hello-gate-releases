@@ -23,9 +23,11 @@ Drop Chrome, Discord, a game or any other app onto the window to lock it. It the
 ## Download
 1. Open the [latest release](https://github.com/Easuly/hello-gate-releases/releases/latest).
 2. Download `HelloGateSetup.exe` and run it.
-3. Follow the three steps: Continue, Install, Open Hello Gate.
+3. Follow the steps: Continue, pick Simple or Full protection, Install, Open Hello Gate.
 
-Windows asks for admin approval during the install. If you'd rather not install, choose "Try it without installing" on the first page.
+Windows asks for admin approval during the install. No admin rights? Choose "Install just for me, no admin" on the first page.
+
+The setup only installs. The app itself goes to `C:\Program Files\HelloGate` (or, for "just for me", to `AppData\Local\Programs\HelloGate` in your user folder), so you can delete the setup file afterwards. To update by hand, download the new setup and run it. It asks before replacing the installed version and keeps your settings.
 
 If Windows shows a blue "Windows protected your PC" box the first time:
 
@@ -62,10 +64,10 @@ Good to know about Full:
 - Always remove Hello Gate from Installed apps. If you delete its folder by hand, locked apps stay blocked. To unblock one, open Command Prompt as administrator and run `icacls "C:\path\to\app.exe" /remove:d *S-1-1-0`.
 - It can't block apps from the Microsoft Store.
 - Some apps move to a new folder when they update. Add them again after that.
-- An administrator can always undo it. Full protection is for people who use your PC without admin rights.
+- An administrator can always undo it, and so can the owner of an app that is installed inside their own user folder. Full protection is for other people who use your PC without admin rights.
 
 ## Installing and removing
-The setup installs Hello Gate (if you skipped it, turning on "Always on" in Settings does the same): it starts with Windows, appears in the Start menu, and is listed under Installed apps. To remove it, uninstall it from Installed apps. Hello Gate asks you to confirm it's you, releases your locked files and folders, and then removes itself.
+Hello Gate starts by itself when you sign in to Windows, appears in the Start menu, and is listed under Installed apps. If you installed "just for me", turning on "Always on" in Settings moves it to the full install. To remove it, uninstall it from Installed apps. Hello Gate asks you to confirm it's you, releases your locked files and folders, and then removes itself.
 
 ## Apps from the Store
 Apps installed from the Microsoft Store can't be dropped onto the window. Open the app, then choose "Pick from running apps" at the bottom of the Apps tab.
@@ -106,9 +108,11 @@ NanumSquareRound by NAVER is included under the SIL Open Font License 1.1. [Deta
 ## 받기
 1. [최신 버전](https://github.com/Easuly/hello-gate-releases/releases/latest)을 열어요.
 2. `HelloGateSetup.exe`를 받아서 실행해요.
-3. 세 단계를 따라가요: Continue, Install, Open Hello Gate.
+3. 안내를 따라가요: Continue, 간편 보호나 완전한 보호 고르기, Install, Open Hello Gate.
 
-설치하는 동안 윈도우가 관리자 승인을 물어봐요. 설치하고 싶지 않으면 첫 화면에서 "Try it without installing"을 골라요.
+설치하는 동안 윈도우가 관리자 승인을 물어봐요. 관리자 권한이 없으면 첫 화면에서 "Install just for me, no admin"을 골라요.
+
+설치 파일은 설치만 해요. 앱은 `C:\Program Files\HelloGate`에 깔려요("나만 쓰게"는 내 사용자 폴더의 `AppData\Local\Programs\HelloGate`). 설치가 끝나면 설치 파일은 지워도 돼요. 직접 업데이트하려면 새 설치 파일을 받아서 실행하면 돼요. 설치된 버전을 바꿀지 먼저 묻고, 설정은 그대로 둬요.
 
 처음 켤 때 윈도우가 파란 "PC 보호" 창을 띄우면:
 
@@ -145,10 +149,10 @@ Hello Gate 창을 열면 본인 확인을 하기 전까지는 잠금 화면만 �
 - 지울 때는 꼭 "설치된 앱"에서 제거해요. 폴더만 손으로 지우면 잠근 앱이 막힌 채 남아요. 그럴 때는 관리자 권한 명령 프롬프트에서 `icacls "C:\앱\경로\app.exe" /remove:d *S-1-1-0`을 실행하면 풀려요.
 - 마이크로소프트 스토어에서 받은 앱은 막지 못해요.
 - 업데이트할 때 폴더가 바뀌는 앱은 업데이트 뒤에 다시 등록해 주세요.
-- 관리자는 언제든 풀 수 있어요. 완전한 보호는 관리자 권한 없이 이 PC를 쓰는 사람을 막기 위한 거예요.
+- 관리자는 언제든 풀 수 있어요. 자기 사용자 폴더에 깔린 앱은 그 사용자도 풀 수 있어요. 완전한 보호는 관리자 권한 없이 이 PC를 쓰는 다른 사람을 막기 위한 거예요.
 
 ## 설치와 제거
-설치 안내를 따라가면 Hello Gate가 설치돼요. 건너뛰었다면 설정에서 "Always on"을 켜도 똑같이 설치돼요. 윈도우와 함께 시작하고, 시작 메뉴와 "설치된 앱" 목록에 올라가요. 지울 때는 "설치된 앱"에서 제거하면 돼요. 본인 확인을 한 뒤 잠근 파일과 폴더를 풀고 스스로 지워져요.
+Hello Gate는 윈도우에 로그인하면 스스로 켜지고, 시작 메뉴와 "설치된 앱" 목록에 올라가요. "나만 쓰게" 설치했다면 설정에서 "Always on"을 켜면 모두를 위한 설치로 옮겨 가요. 지울 때는 "설치된 앱"에서 제거하면 돼요. 본인 확인을 한 뒤 잠근 파일과 폴더를 풀고 스스로 지워져요.
 
 ## 스토어에서 받은 앱
 마이크로소프트 스토어에서 받은 앱은 창에 끌어다 놓을 수 없어요. 그 앱을 켠 다음, Apps 탭 아래의 "Pick from running apps"에서 골라요.
