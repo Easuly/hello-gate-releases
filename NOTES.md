@@ -1,6 +1,7 @@
-Hello Gate 0.5.4 (preview)
+Hello Gate 0.5.5 (preview)
 
-- A setup wizard. Download HelloGateSetup.exe and follow three steps. You can still try the app without installing.
-- If Hello Gate is force-closed and comes back, any locked app that is running is paused until you confirm it's you. After that it carries on where it was.
+- Hello Gate has its own icon now, on the app, the window and the hidden icons area.
+- A new emblem on the lock screen and the first setup page. It blinks, follows your cursor, and reacts when you unlock.
+- The padlock on a file opens while that file is unlocked.
 
 If Windows shows a blue box the first time, click "More info", then "Run anyway".
