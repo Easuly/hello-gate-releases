@@ -42,7 +42,8 @@ jobs:
             for asset in $assets; do
               case "$asset" in
                 *.zip) gh release delete-asset "$tag" "$asset" --yes ;;
-                hello-gate.exe) echo "$assets" | grep -qx HelloGateSetup.exe && gh release delete-asset "$tag" "$asset" --yes ;;
+                hello-gate.exe)
+                  if echo "$assets" | grep -qx HelloGateSetup.exe; then gh release delete-asset "$tag" "$asset" --yes; fi ;;
               esac
             done
           done
