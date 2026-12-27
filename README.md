@@ -58,7 +58,7 @@ Opening the Hello Gate window shows only a lock screen until you confirm it's yo
 The setup asks which one you want. You can switch later in Settings, on the Security tab.
 
 - **Simple** pauses a locked app as it opens and asks who you are. It changes nothing about your apps. If someone force-closes Hello Gate, locked apps can open for about a second until it comes back.
-- **Full** does the same while Hello Gate is running. The moment Hello Gate stops, Windows itself refuses to start your locked apps until it is running again. It needs "Always on".
+- **Full** does the same while Hello Gate is running. The moment Hello Gate stops, Windows itself refuses to start your locked apps until it is running again. That includes turning Hello Gate off yourself with the power button: locked apps that are closed stay closed until you turn it back on. Apps you had already opened keep running and are not asked about again. It needs "Always on".
 
 Good to know about Full:
 - Always remove Hello Gate from Installed apps. If you delete its folder by hand, locked apps stay blocked. To unblock one, open Command Prompt as administrator and run `icacls "C:\path\to\app.exe" /remove:d *S-1-1-0`.
@@ -143,7 +143,7 @@ Hello Gate 창을 열면 본인 확인을 하기 전까지는 잠금 화면만 �
 설치 안내에서 둘 중 하나를 골라요. 나중에 설정의 Security 탭에서 바꿀 수 있어요.
 
 - **간편 보호(Simple)**: 잠근 앱이 켜지면 멈추고 본인 확인을 받아요. 앱에는 아무것도 바꾸지 않아요. 누가 Hello Gate를 강제로 끄면, 다시 켜질 때까지 1초쯤 잠근 앱이 열릴 수 있어요.
-- **완전한 보호(Full)**: Hello Gate가 돌고 있는 동안은 간편 보호와 같아요. Hello Gate가 꺼지는 순간부터 다시 켜질 때까지는 윈도우가 잠근 앱의 실행 자체를 막아요. "Always on"이 켜져 있어야 해요.
+- **완전한 보호(Full)**: Hello Gate가 돌고 있는 동안은 간편 보호와 같아요. Hello Gate가 꺼지는 순간부터 다시 켜질 때까지는 윈도우가 잠근 앱의 실행 자체를 막아요. 전원 단추로 Hello Gate를 직접 껐을 때도 마찬가지예요. 꺼져 있는 잠근 앱은 다시 켤 때까지 열리지 않아요. 이미 열어 둔 앱은 그대로 돌고, 다시 묻지 않아요. "Always on"이 켜져 있어야 해요.
 
 완전한 보호를 쓸 때 알아둘 것:
 - 지울 때는 꼭 "설치된 앱"에서 제거해요. 폴더만 손으로 지우면 잠근 앱이 막힌 채 남아요. 그럴 때는 관리자 권한 명령 프롬프트에서 `icacls "C:\앱\경로\app.exe" /remove:d *S-1-1-0`을 실행하면 풀려요.

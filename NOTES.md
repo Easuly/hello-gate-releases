@@ -1,6 +1,8 @@
-Hello Gate 0.7.2
+Hello Gate 0.7.3
 
-- Fixed: installing or updating could reset your settings, including the list of locked apps and files. Settings now stay through updates. Settings that were already reset cannot be brought back, so please add your apps and files again.
-- "Check for updates" finds a new version right away and tells you which version you are on.
+- Full protection no longer freezes or re-asks about apps you had already opened when Hello Gate restarts. This also fixes the mouse stutter some people saw after a forced close.
+- Full protection now also blocks locked apps when you turn Hello Gate off yourself with the power button.
+- "Translucent background" is now "Acrylic background". It needs Windows 11 or later and is switched off on older versions.
+- A new envelope icon on the alert email screen.
 
 If Windows shows a blue box the first time, click "More info", then "Run anyway".
