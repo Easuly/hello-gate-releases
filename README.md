@@ -52,6 +52,18 @@ This is access blocking, not encryption. Turn the lock off (the power button) be
 ## The app itself is locked too
 Opening the Hello Gate window shows only a lock screen until you confirm it's you, so nobody can browse the list of what you've locked. It locks again when you close or minimize the window, or step away.
 
+## Simple or Full protection
+The setup asks which one you want. You can switch later in Settings, on the Security tab.
+
+- **Simple** pauses a locked app as it opens and asks who you are. It changes nothing about your apps. If someone force-closes Hello Gate, locked apps can open for about a second until it comes back.
+- **Full** does the same while Hello Gate is running. The moment Hello Gate stops, Windows itself refuses to start your locked apps until it is running again. It needs "Always on".
+
+Good to know about Full:
+- Always remove Hello Gate from Installed apps. If you delete its folder by hand, locked apps stay blocked. To unblock one, open Command Prompt as administrator and run `icacls "C:\path\to\app.exe" /remove:d *S-1-1-0`.
+- It can't block apps from the Microsoft Store.
+- Some apps move to a new folder when they update. Add them again after that.
+- An administrator can always undo it. Full protection is for people who use your PC without admin rights.
+
 ## Installing and removing
 The setup installs Hello Gate (if you skipped it, turning on "Always on" in Settings does the same): it starts with Windows, appears in the Start menu, and is listed under Installed apps. To remove it, uninstall it from Installed apps. Hello Gate asks you to confirm it's you, releases your locked files and folders, and then removes itself.
 
@@ -122,6 +134,18 @@ Files & Folders 탭에서 파일이나 폴더를 더하면 잠겨요. 열거나 
 
 ## 앱 자체도 잠겨요
 Hello Gate 창을 열면 본인 확인을 하기 전까지는 잠금 화면만 보여요. 무엇을 잠갔는지 다른 사람이 훑어볼 수 없어요. 창을 닫거나 내리거나 자리를 비우면 다시 잠겨요.
+
+## 간편 보호와 완전한 보호
+설치 안내에서 둘 중 하나를 골라요. 나중에 설정의 Security 탭에서 바꿀 수 있어요.
+
+- **간편 보호(Simple)**: 잠근 앱이 켜지면 멈추고 본인 확인을 받아요. 앱에는 아무것도 바꾸지 않아요. 누가 Hello Gate를 강제로 끄면, 다시 켜질 때까지 1초쯤 잠근 앱이 열릴 수 있어요.
+- **완전한 보호(Full)**: Hello Gate가 돌고 있는 동안은 간편 보호와 같아요. Hello Gate가 꺼지는 순간부터 다시 켜질 때까지는 윈도우가 잠근 앱의 실행 자체를 막아요. "Always on"이 켜져 있어야 해요.
+
+완전한 보호를 쓸 때 알아둘 것:
+- 지울 때는 꼭 "설치된 앱"에서 제거해요. 폴더만 손으로 지우면 잠근 앱이 막힌 채 남아요. 그럴 때는 관리자 권한 명령 프롬프트에서 `icacls "C:\앱\경로\app.exe" /remove:d *S-1-1-0`을 실행하면 풀려요.
+- 마이크로소프트 스토어에서 받은 앱은 막지 못해요.
+- 업데이트할 때 폴더가 바뀌는 앱은 업데이트 뒤에 다시 등록해 주세요.
+- 관리자는 언제든 풀 수 있어요. 완전한 보호는 관리자 권한 없이 이 PC를 쓰는 사람을 막기 위한 거예요.
 
 ## 설치와 제거
 설치 안내를 따라가면 Hello Gate가 설치돼요. 건너뛰었다면 설정에서 "Always on"을 켜도 똑같이 설치돼요. 윈도우와 함께 시작하고, 시작 메뉴와 "설치된 앱" 목록에 올라가요. 지울 때는 "설치된 앱"에서 제거하면 돼요. 본인 확인을 한 뒤 잠근 파일과 폴더를 풀고 스스로 지워져요.
