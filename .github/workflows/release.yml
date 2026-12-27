@@ -1,4 +1,5 @@
-# Builds a release from dist/. latest.txt holds the version on line 1 and the exe's SHA-256 on line 2.
+# Builds a release from dist/. latest.txt holds the version on line 1 and the setup file's SHA-256 on line 2.
+# The setup file is the app itself, so updates download the same file.
 name: release
 on:
   push:
@@ -16,12 +17,17 @@ jobs:
         run: |
           version=$(sed -n 1p latest.txt)
           # Stop if the file doesn't match the fingerprint in latest.txt
-          echo "$(sed -n 2p latest.txt)  dist/hello-gate.exe" | sha256sum -c -
+          echo "$(sed -n 2p latest.txt)  dist/HelloGateSetup.exe" | sha256sum -c -
           if gh release view "v$version" >/dev/null 2>&1; then
             # Already released: just refresh the title and notes
             gh release edit "v$version" --title "Hello Gate $version (preview)" --notes-file NOTES.md --prerelease=false --latest
+            # The setup file is the only download
+            gh release upload "v$version" dist/HelloGateSetup.exe --clobber
+            for asset in $(gh release view "v$version" --json assets -q '.assets[].name'); do
+              [ "$asset" = "HelloGateSetup.exe" ] || gh release delete-asset "v$version" "$asset" --yes
+            done
           else
-            gh release create "v$version" dist/HelloGateSetup.exe dist/hello-gate.exe dist/hello-gate.zip \
+            gh release create "v$version" dist/HelloGateSetup.exe \
               --title "Hello Gate $version (preview)" --notes-file NOTES.md --latest
           fi
           # Keep older releases under the current app name, English notes only
