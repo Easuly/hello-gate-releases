@@ -52,6 +52,9 @@ This is access blocking, not encryption. Turn the lock off (the power button) be
 ## The app itself is locked too
 Opening the Hello Gate window shows only a lock screen until you confirm it's you, so nobody can browse the list of what you've locked. It locks again when you close or minimize the window, or step away.
 
+## Installing and removing
+Turning on "Always on" in Settings installs Hello Gate: it starts with Windows, appears in the Start menu, and is listed under Installed apps. To remove it, uninstall it from Installed apps. Hello Gate asks you to confirm it's you, releases your locked files and folders, and then removes itself.
+
 ## Apps from the Store
 Apps installed from the Microsoft Store can't be dropped onto the window. Open the app, then choose "Pick from running apps" at the bottom of the Apps tab.
 
@@ -119,6 +122,9 @@ Files & Folders 탭에서 파일이나 폴더를 더하면 잠겨요. 열거나 
 
 ## 앱 자체도 잠겨요
 Hello Gate 창을 열면 본인 확인을 하기 전까지는 잠금 화면만 보여요. 무엇을 잠갔는지 다른 사람이 훑어볼 수 없어요. 창을 닫거나 내리거나 자리를 비우면 다시 잠겨요.
+
+## 설치와 제거
+설정에서 "Always on"을 켜면 Hello Gate가 설치돼요. 윈도우와 함께 시작하고, 시작 메뉴와 "설치된 앱" 목록에 올라가요. 지울 때는 "설치된 앱"에서 제거하면 돼요. 본인 확인을 한 뒤 잠근 파일과 폴더를 풀고 스스로 지워져요.
 
 ## 스토어에서 받은 앱
 마이크로소프트 스토어에서 받은 앱은 창에 끌어다 놓을 수 없어요. 그 앱을 켠 다음, Apps 탭 아래의 "Pick from running apps"에서 골라요.
