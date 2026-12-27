@@ -18,8 +18,6 @@
 Hello Gate makes Windows ask who you are before a chosen app opens.
 Drop Chrome, Discord, a game or any other app onto the window to lock it. It then opens only after Windows Hello (face, fingerprint or Windows PIN) or an app passcode.
 
-> This is an early preview. There are still rough edges, so wait for a more finished version before relying on it on an important PC.
-
 [한국어 설명은 아래에 있어요.](#hello-gate-한국어)
 
 ## Download
@@ -92,8 +90,6 @@ NanumSquareRound by NAVER is included under the SIL Open Font License 1.1. [Deta
 
 윈도우에서 고른 앱을 켤 때마다 본인 확인을 거치게 하는 앱이에요.
 크롬, 디스코드, 게임처럼 남이 열면 곤란한 앱을 창에 끌어다 놓으면 잠기고, 윈도우 헬로(얼굴, 지문, 윈도우 PIN)나 앱 암호로만 열려요.
-
-> 지금은 미리보기 단계예요. 아직 고칠 곳이 남아 있으니, 중요한 PC에는 조금 더 다듬어진 뒤에 써 주세요.
 
 ## 받기
 1. [최신 버전](https://github.com/Easuly/hello-gate-releases/releases/latest)을 열어요.

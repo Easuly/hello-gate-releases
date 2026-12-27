@@ -20,7 +20,7 @@ jobs:
           echo "$(sed -n 2p latest.txt)  dist/HelloGateSetup.exe" | sha256sum -c -
           if gh release view "v$version" >/dev/null 2>&1; then
             # Already released: just refresh the title and notes
-            gh release edit "v$version" --title "Hello Gate $version (preview)" --notes-file NOTES.md --prerelease=false --latest
+            gh release edit "v$version" --title "Hello Gate $version" --notes-file NOTES.md --prerelease=false --latest
             # The setup file is the only download
             gh release upload "v$version" dist/HelloGateSetup.exe --clobber
             for asset in $(gh release view "v$version" --json assets -q '.assets[].name'); do
@@ -28,13 +28,13 @@ jobs:
             done
           else
             gh release create "v$version" dist/HelloGateSetup.exe \
-              --title "Hello Gate $version (preview)" --notes-file NOTES.md --latest
+              --title "Hello Gate $version" --notes-file NOTES.md --latest
           fi
           # Keep older releases under the current app name, English notes only
           for tag in $(gh release list --limit 50 --json tagName -q '.[].tagName'); do
             [ "$tag" = "v$version" ] && continue
-            gh release view "$tag" --json body -q .body | sed '/^---$/,$d; s/App Lock/Hello Gate/g; s/There is still no paid code signature, so Windows shows a blue warning the first time\./If Windows shows a blue box the first time,/; s/^Click "More info", then "Run anyway"\.$/click "More info", then "Run anyway"./' > old-notes.md
+            gh release view "$tag" --json body -q .body | sed '/^---$/,$d; s/App Lock/Hello Gate/g; s/ (preview)$//; s/^Earlier preview release\.$/Earlier release./; s/There is still no paid code signature, so Windows shows a blue warning the first time\./If Windows shows a blue box the first time,/; s/^Click "More info", then "Run anyway"\.$/click "More info", then "Run anyway"./' > old-notes.md
             # Notes written only in Korean get a short English line instead
-            if LC_ALL=C.UTF-8 grep -qP '[\x{AC00}-\x{D7A3}]' old-notes.md; then echo "Earlier preview release." > old-notes.md; fi
-            gh release edit "$tag" --title "Hello Gate ${tag#v} (preview)" --notes-file old-notes.md
+            if LC_ALL=C.UTF-8 grep -qP '[\x{AC00}-\x{D7A3}]' old-notes.md; then echo "Earlier release." > old-notes.md; fi
+            gh release edit "$tag" --title "Hello Gate ${tag#v}" --notes-file old-notes.md
           done

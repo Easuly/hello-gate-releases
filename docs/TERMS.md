@@ -3,7 +3,7 @@
 Effective date: December 27, 2026
 Applies to: Hello Gate, a Windows app
 
-> This is a draft for the preview stage. It has not been reviewed by a lawyer.
+> This is a draft. It has not been reviewed by a lawyer.
 
 ## 1. What the app does
 When a program you chose starts, Hello Gate asks you to confirm it's you (Windows Hello or an app passcode) before the program opens.

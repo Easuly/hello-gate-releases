@@ -3,7 +3,7 @@
 Effective date: December 27, 2026
 Applies to: Hello Gate, a Windows app
 
-> This is a draft for the preview stage. It has not been reviewed by a lawyer.
+> This is a draft. It has not been reviewed by a lawyer.
 
 ## In short
 Hello Gate keeps your information on your PC. Nothing about you leaves the PC unless you turn on alert emails, and then only what is listed in section 3.
