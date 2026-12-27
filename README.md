@@ -24,8 +24,10 @@ Drop Chrome, Discord, a game or any other app onto the window to lock it. It the
 
 ## Download
 1. Open the [latest release](https://github.com/Easuly/hello-gate-releases/releases/latest).
-2. Download `hello-gate.zip` and unzip it.
-3. Run `hello-gate.exe`. There is no installer.
+2. Download `HelloGateSetup.exe` and run it.
+3. Follow the three steps: Continue, Install, Open Hello Gate.
+
+Windows asks for admin approval during the install. If you'd rather not install, choose "Try it without installing" on the first page.
 
 If Windows shows a blue "Windows protected your PC" box the first time:
 
@@ -53,7 +55,7 @@ This is access blocking, not encryption. Turn the lock off (the power button) be
 Opening the Hello Gate window shows only a lock screen until you confirm it's you, so nobody can browse the list of what you've locked. It locks again when you close or minimize the window, or step away.
 
 ## Installing and removing
-Turning on "Always on" in Settings installs Hello Gate: it starts with Windows, appears in the Start menu, and is listed under Installed apps. To remove it, uninstall it from Installed apps. Hello Gate asks you to confirm it's you, releases your locked files and folders, and then removes itself.
+The setup installs Hello Gate (if you skipped it, turning on "Always on" in Settings does the same): it starts with Windows, appears in the Start menu, and is listed under Installed apps. To remove it, uninstall it from Installed apps. Hello Gate asks you to confirm it's you, releases your locked files and folders, and then removes itself.
 
 ## Apps from the Store
 Apps installed from the Microsoft Store can't be dropped onto the window. Open the app, then choose "Pick from running apps" at the bottom of the Apps tab.
@@ -95,8 +97,10 @@ NanumSquareRound by NAVER is included under the SIL Open Font License 1.1. [Deta
 
 ## 받기
 1. [최신 버전](https://github.com/Easuly/hello-gate-releases/releases/latest)을 열어요.
-2. `hello-gate.zip`을 받아서 풀어요.
-3. `hello-gate.exe`를 켜요. 설치 과정은 없어요.
+2. `HelloGateSetup.exe`를 받아서 실행해요.
+3. 세 단계를 따라가요: Continue, Install, Open Hello Gate.
+
+설치하는 동안 윈도우가 관리자 승인을 물어봐요. 설치하고 싶지 않으면 첫 화면에서 "Try it without installing"을 골라요.
 
 처음 켤 때 윈도우가 파란 "PC 보호" 창을 띄우면:
 
@@ -124,7 +128,7 @@ Files & Folders 탭에서 파일이나 폴더를 더하면 잠겨요. 열거나 
 Hello Gate 창을 열면 본인 확인을 하기 전까지는 잠금 화면만 보여요. 무엇을 잠갔는지 다른 사람이 훑어볼 수 없어요. 창을 닫거나 내리거나 자리를 비우면 다시 잠겨요.
 
 ## 설치와 제거
-설정에서 "Always on"을 켜면 Hello Gate가 설치돼요. 윈도우와 함께 시작하고, 시작 메뉴와 "설치된 앱" 목록에 올라가요. 지울 때는 "설치된 앱"에서 제거하면 돼요. 본인 확인을 한 뒤 잠근 파일과 폴더를 풀고 스스로 지워져요.
+설치 안내를 따라가면 Hello Gate가 설치돼요. 건너뛰었다면 설정에서 "Always on"을 켜도 똑같이 설치돼요. 윈도우와 함께 시작하고, 시작 메뉴와 "설치된 앱" 목록에 올라가요. 지울 때는 "설치된 앱"에서 제거하면 돼요. 본인 확인을 한 뒤 잠근 파일과 폴더를 풀고 스스로 지워져요.
 
 ## 스토어에서 받은 앱
 마이크로소프트 스토어에서 받은 앱은 창에 끌어다 놓을 수 없어요. 그 앱을 켠 다음, Apps 탭 아래의 "Pick from running apps"에서 골라요.

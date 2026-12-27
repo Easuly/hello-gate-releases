@@ -21,7 +21,7 @@ jobs:
             # Already released: just refresh the title and notes
             gh release edit "v$version" --title "Hello Gate $version (preview)" --notes-file NOTES.md --prerelease=false --latest
           else
-            gh release create "v$version" dist/hello-gate.exe dist/hello-gate.zip \
+            gh release create "v$version" dist/HelloGateSetup.exe dist/hello-gate.exe dist/hello-gate.zip \
               --title "Hello Gate $version (preview)" --notes-file NOTES.md --latest
           fi
           # Keep older releases under the current app name, English notes only
